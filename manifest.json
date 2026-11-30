@@ -52,11 +52,6 @@
       "name": "📂 𝖡𝖤𝖫𝖦𝖤𝖲𝖤𝖫&YAŞAM KANALLARI"
     },
     {
-      "id": "CAT_YEREL_KANALLAR",
-      "type": "tv",
-      "name": "📂 🇹🇷 YEREL KANALLAR 💒🏠🏯"
-    },
-    {
       "id": "CAT_YEREL",
       "type": "tv",
       "name": "📂 YEREL"
@@ -67,14 +62,14 @@
       "name": "📂 ÇOCUK & AİLE"
     },
     {
-      "id": "CAT_SINEMA",
-      "type": "tv",
-      "name": "🎬 SİNEMA & DİZİ"
-    },
-    {
       "id": "CAT_MUZIK_KANALLARI",
       "type": "tv",
       "name": "📂 🇹🇷  MÜZİK KANALLARI 🎵🎸🎻🎹"
+    },
+    {
+      "id": "CAT_YEREL_KANALLAR",
+      "type": "tv",
+      "name": "📂 🇹🇷 YEREL KANALLAR 💒🏠🏯"
     },
     {
       "id": "CAT_COCUK",
@@ -95,6 +90,11 @@
       "id": "CAT_COCUK_KANALLARI",
       "type": "tv",
       "name": "📂 🇹🇷 ÇOCUK KANALLARI 👶🍼"
+    },
+    {
+      "id": "CAT_SINEMA",
+      "type": "tv",
+      "name": "🎬 SİNEMA & DİZİ"
     },
     {
       "id": "CAT_YURTDISI_KANALLAR",
