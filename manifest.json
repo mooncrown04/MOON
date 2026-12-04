@@ -57,11 +57,6 @@
       "name": "📂 YEREL"
     },
     {
-      "id": "CAT_COCUK_AILE",
-      "type": "tv",
-      "name": "📂 ÇOCUK & AİLE"
-    },
-    {
       "id": "CAT_SINEMA",
       "type": "tv",
       "name": "🎬 SİNEMA & DİZİ"
@@ -97,9 +92,9 @@
       "name": "📂 🇹🇷 ÇOCUK KANALLARI 👶🍼"
     },
     {
-      "id": "CAT_YURTDISI_KANALLAR",
+      "id": "CAT_COCUK_AILE",
       "type": "tv",
-      "name": "📂 🇪🇺 YURTDIŞI KANALLAR"
+      "name": "📂 ÇOCUK & AİLE"
     },
     {
       "id": "CAT_DENEME",
