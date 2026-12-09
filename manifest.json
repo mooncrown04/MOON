@@ -47,9 +47,9 @@
       "name": "🎬 SİNEMA & DİZİ"
     },
     {
-      "id": "CAT_𝖡𝖤𝖫𝖦𝖤𝖲𝖤𝖫YASAM_KANALLARI",
+      "id": "CAT_GENEL",
       "type": "tv",
-      "name": "📂 𝖡𝖤𝖫𝖦𝖤𝖲𝖤𝖫&YAŞAM KANALLARI"
+      "name": "📂 GENEL"
     },
     {
       "id": "CAT_SINEMA",
@@ -85,6 +85,11 @@
       "id": "CAT_EGITIM",
       "type": "tv",
       "name": "📂 EĞITIM"
+    },
+    {
+      "id": "CAT_𝖡𝖤𝖫𝖦𝖤𝖲𝖤𝖫YASAM_KANALLARI",
+      "type": "tv",
+      "name": "📂 𝖡𝖤𝖫𝖦𝖤𝖲𝖤𝖫&YAŞAM KANALLARI"
     },
     {
       "id": "CAT_DIZISINEMA_KANALLARI",
