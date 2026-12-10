@@ -52,19 +52,14 @@
       "name": "📂 GENEL"
     },
     {
-      "id": "CAT_SINEMA",
-      "type": "tv",
-      "name": "🎬 SİNEMA & DİZİ"
-    },
-    {
       "id": "CAT_YEREL",
       "type": "tv",
       "name": "📂 YEREL"
     },
     {
-      "id": "CAT_COCUK_AILE",
+      "id": "CAT_SINEMA",
       "type": "tv",
-      "name": "📂 ÇOCUK & AİLE"
+      "name": "🎬 SİNEMA & DİZİ"
     },
     {
       "id": "CAT_MUZIK_KANALLARI",
@@ -100,6 +95,11 @@
       "id": "CAT_COCUK_KANALLARI",
       "type": "tv",
       "name": "📂 🇹🇷 ÇOCUK KANALLARI 👶🍼"
+    },
+    {
+      "id": "CAT_COCUK_AILE",
+      "type": "tv",
+      "name": "📂 ÇOCUK & AİLE"
     },
     {
       "id": "CAT_YURTDISI_KANALLAR",
