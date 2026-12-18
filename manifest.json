@@ -97,6 +97,11 @@
       "name": "📂 🇹🇷 ÇOCUK KANALLARI 👶🍼"
     },
     {
+      "id": "CAT_COCUK_AILE",
+      "type": "tv",
+      "name": "📂 ÇOCUK & AİLE"
+    },
+    {
       "id": "CAT_KANALLAR",
       "type": "tv",
       "name": "📂 KANALLAR"
@@ -105,6 +110,11 @@
       "id": "CAT_YURTDISI_KANALLAR",
       "type": "tv",
       "name": "📂 🇪🇺 YURTDIŞI KANALLAR"
+    },
+    {
+      "id": "CAT_DENEME",
+      "type": "tv",
+      "name": "📂 DENEME"
     },
     {
       "id": "CAT_YABANCI_MUZIK_KANALLARI",
