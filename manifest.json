@@ -102,6 +102,11 @@
       "name": "📂 ÇOCUK & AİLE"
     },
     {
+      "id": "CAT_KANALLAR",
+      "type": "tv",
+      "name": "📂 KANALLAR"
+    },
+    {
       "id": "CAT_YURTDISI_KANALLAR",
       "type": "tv",
       "name": "📂 🇪🇺 YURTDIŞI KANALLAR"
